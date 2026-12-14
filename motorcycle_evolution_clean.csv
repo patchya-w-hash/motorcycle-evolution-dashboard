@@ -1,0 +1,601 @@
+model_id,era_period,engine_type,segment,displacement_cc,fuel_efficiency_km_l,annual_sales_units,safety_score
+MOTO-001,Classic (<1990),2-Stroke,Cruiser,420,24.1,2747,30.4
+MOTO-002,Classic (<1990),2-Stroke,Cruiser,265,24.7,10005,43
+MOTO-003,Classic (<1990),2-Stroke,Adventure,190,32.9,5054,50
+MOTO-004,Classic (<1990),2-Stroke,Cruiser,395,22.2,1800,32.4
+MOTO-005,Classic (<1990),2-Stroke,Scooter,110,35.9,21821,31.5
+MOTO-006,Classic (<1990),2-Stroke,Sport,190,21.2,8716,30.9
+MOTO-007,Classic (<1990),2-Stroke,Sport,330,27.5,4823,34.5
+MOTO-008,Classic (<1990),2-Stroke,Cruiser,300,28.5,9383,30.1
+MOTO-009,Classic (<1990),2-Stroke,Cruiser,340,16.6,4321,31
+MOTO-010,Classic (<1990),2-Stroke,Scooter,130,41.6,18850,41
+MOTO-011,Classic (<1990),2-Stroke,Commuter,105,36.3,10726,34
+MOTO-012,Classic (<1990),2-Stroke,Cruiser,460,20.5,3961,36.3
+MOTO-013,Classic (<1990),2-Stroke,Cruiser,410,26,7364,44.7
+MOTO-014,Classic (<1990),2-Stroke,Cruiser,255,23.7,5658,43.3
+MOTO-015,Classic (<1990),2-Stroke,Sport,185,20.8,8504,43.8
+MOTO-016,Classic (<1990),2-Stroke,Sport,165,26.9,7026,41.7
+MOTO-017,Classic (<1990),2-Stroke,Cruiser,320,23.1,8014,34.6
+MOTO-018,Classic (<1990),2-Stroke,Cruiser,370,17.5,4380,28.1
+MOTO-019,Classic (<1990),2-Stroke,Sport,165,25.8,7876,39.3
+MOTO-020,Classic (<1990),2-Stroke,Sport,200,26.3,6418,34.2
+MOTO-021,Classic (<1990),2-Stroke,Adventure,205,24.4,9033,48.9
+MOTO-022,Classic (<1990),2-Stroke,Scooter,90,39.8,19238,52.3
+MOTO-023,Classic (<1990),2-Stroke,Cruiser,325,24.9,3593,35.2
+MOTO-024,Classic (<1990),2-Stroke,Commuter,125,33.4,11550,42.7
+MOTO-025,Classic (<1990),2-Stroke,Sport,225,29.5,7416,41
+MOTO-026,Classic (<1990),2-Stroke,Commuter,130,36,17009,28
+MOTO-027,Classic (<1990),2-Stroke,Scooter,110,43.7,20413,29.1
+MOTO-028,Classic (<1990),2-Stroke,Commuter,105,36.2,12096,32.3
+MOTO-029,Classic (<1990),2-Stroke,Cruiser,470,25.6,6827,37.3
+MOTO-030,Classic (<1990),2-Stroke,Sport,195,28.7,10001,36.6
+MOTO-031,Classic (<1990),2-Stroke,Cruiser,305,21.2,1800,44.3
+MOTO-032,Classic (<1990),2-Stroke,Cruiser,395,26.9,4014,34.8
+MOTO-033,Classic (<1990),2-Stroke,Commuter,95,34.1,10612,42.3
+MOTO-034,Classic (<1990),2-Stroke,Cruiser,390,19.5,1800,49.1
+MOTO-035,Classic (<1990),2-Stroke,Commuter,150,37.7,15949,36.3
+MOTO-036,Classic (<1990),2-Stroke,Scooter,65,31.8,14911,38.9
+MOTO-037,Classic (<1990),2-Stroke,Scooter,150,45.8,19630,37.5
+MOTO-038,Classic (<1990),2-Stroke,Commuter,120,28.2,18068,41.9
+MOTO-039,Classic (<1990),2-Stroke,Sport,275,22.5,9430,49.2
+MOTO-040,Classic (<1990),2-Stroke,Commuter,130,32.2,16922,34.7
+MOTO-041,Classic (<1990),2-Stroke,Commuter,120,36.2,8830,39.9
+MOTO-042,Classic (<1990),2-Stroke,Sport,315,18.4,9794,45.9
+MOTO-043,Classic (<1990),2-Stroke,Cruiser,440,22.4,7090,33.8
+MOTO-044,Classic (<1990),2-Stroke,Scooter,115,36,19114,38.1
+MOTO-045,Classic (<1990),2-Stroke,Sport,295,32.9,5959,53
+MOTO-046,Classic (<1990),2-Stroke,Commuter,145,28.2,12918,36.6
+MOTO-047,Classic (<1990),2-Stroke,Cruiser,410,20.3,1800,38
+MOTO-048,Classic (<1990),2-Stroke,Commuter,120,34.9,17543,34
+MOTO-049,Classic (<1990),2-Stroke,Cruiser,255,24.7,1800,32.9
+MOTO-050,Classic (<1990),2-Stroke,Commuter,125,43.1,12366,28.8
+MOTO-051,Classic (<1990),2-Stroke,Sport,155,17.9,6214,48
+MOTO-052,Classic (<1990),2-Stroke,Cruiser,305,15,4196,63.2
+MOTO-053,Classic (<1990),2-Stroke,Adventure,190,39,5892,32.7
+MOTO-054,Classic (<1990),2-Stroke,Commuter,145,35.5,11658,50.3
+MOTO-055,Classic (<1990),2-Stroke,Sport,165,26.5,3306,49.6
+MOTO-056,Classic (<1990),2-Stroke,Commuter,145,37.9,14121,28.1
+MOTO-057,Classic (<1990),2-Stroke,Adventure,210,27,7342,43.8
+MOTO-058,Classic (<1990),2-Stroke,Cruiser,370,29.3,6896,47.6
+MOTO-059,Classic (<1990),2-Stroke,Sport,295,20.6,3844,40.8
+MOTO-060,Classic (<1990),2-Stroke,Sport,245,22.6,9670,47.1
+MOTO-061,Classic (<1990),2-Stroke,Cruiser,335,17.6,7973,43
+MOTO-062,Classic (<1990),2-Stroke,Cruiser,265,18.2,3576,35.2
+MOTO-063,Classic (<1990),2-Stroke,Adventure,265,25,8243,37.1
+MOTO-064,Classic (<1990),2-Stroke,Commuter,105,36.1,13225,45.4
+MOTO-065,Classic (<1990),2-Stroke,Sport,155,29,8959,49.4
+MOTO-066,Classic (<1990),2-Stroke,Sport,170,21.3,1800,39.4
+MOTO-067,Classic (<1990),2-Stroke,Cruiser,280,27.2,4026,35.1
+MOTO-068,Classic (<1990),2-Stroke,Cruiser,255,25.8,10338,33.9
+MOTO-069,Classic (<1990),2-Stroke,Commuter,120,41.4,14436,38.8
+MOTO-070,Classic (<1990),2-Stroke,Cruiser,470,17.1,3609,37.1
+MOTO-071,Classic (<1990),2-Stroke,Scooter,70,37.1,14156,40.9
+MOTO-072,Classic (<1990),2-Stroke,Sport,335,24.5,12805,43.3
+MOTO-073,Classic (<1990),2-Stroke,Commuter,120,40.3,17338,49.3
+MOTO-074,Classic (<1990),2-Stroke,Commuter,140,31.7,18876,40.1
+MOTO-075,Classic (<1990),2-Stroke,Commuter,115,40.9,9511,45.8
+MOTO-076,Classic (<1990),2-Stroke,Sport,215,24.5,9495,48.8
+MOTO-077,Classic (<1990),2-Stroke,Commuter,150,40.5,8399,34.4
+MOTO-078,Classic (<1990),2-Stroke,Sport,265,28.2,2456,49.9
+MOTO-079,Classic (<1990),2-Stroke,Commuter,115,43.5,18325,31
+MOTO-080,Classic (<1990),2-Stroke,Sport,165,29.1,7260,38.9
+MOTO-081,Classic (<1990),2-Stroke,Cruiser,390,24.9,3570,37.8
+MOTO-082,Classic (<1990),2-Stroke,Scooter,140,39.3,15709,36.8
+MOTO-083,Classic (<1990),2-Stroke,Commuter,120,40,16263,33.1
+MOTO-084,Classic (<1990),2-Stroke,Sport,290,22.7,7780,39
+MOTO-085,Classic (<1990),2-Stroke,Cruiser,285,28,8058,39.3
+MOTO-086,Classic (<1990),2-Stroke,Cruiser,280,28.5,4165,23.5
+MOTO-087,Classic (<1990),2-Stroke,Commuter,120,35.1,12357,26.1
+MOTO-088,Classic (<1990),2-Stroke,Sport,220,22.8,8346,45.8
+MOTO-089,Classic (<1990),2-Stroke,Commuter,110,37.8,17367,36.1
+MOTO-090,Classic (<1990),2-Stroke,Sport,335,24.8,9935,48.8
+MOTO-091,Classic (<1990),2-Stroke,Scooter,70,35.8,12598,53.8
+MOTO-092,Classic (<1990),2-Stroke,Commuter,125,35,15810,39.6
+MOTO-093,Classic (<1990),2-Stroke,Sport,320,20.8,3634,45.2
+MOTO-094,Classic (<1990),2-Stroke,Commuter,115,31.8,16205,44.6
+MOTO-095,Classic (<1990),2-Stroke,Cruiser,440,23.8,5439,38.7
+MOTO-096,Classic (<1990),2-Stroke,Scooter,85,44.7,9683,25.6
+MOTO-097,Classic (<1990),2-Stroke,Cruiser,410,25.6,3849,33
+MOTO-098,Classic (<1990),2-Stroke,Scooter,80,37.1,21266,28.8
+MOTO-099,Classic (<1990),2-Stroke,Commuter,95,42.8,17986,31.1
+MOTO-100,Classic (<1990),2-Stroke,Commuter,145,38.8,12346,40.7
+MOTO-101,Classic (<1990),2-Stroke,Sport,185,25.9,4653,49.3
+MOTO-102,Classic (<1990),2-Stroke,Commuter,145,33.8,10243,25
+MOTO-103,Classic (<1990),2-Stroke,Commuter,95,35,21428,35.4
+MOTO-104,Classic (<1990),2-Stroke,Commuter,110,34.9,24460,39.8
+MOTO-105,Classic (<1990),2-Stroke,Cruiser,395,18.3,5453,43.9
+MOTO-106,Classic (<1990),2-Stroke,Cruiser,385,21.5,6559,49.5
+MOTO-107,Classic (<1990),2-Stroke,Cruiser,320,18.3,5601,38.6
+MOTO-108,Classic (<1990),2-Stroke,Commuter,120,36.3,19609,31.7
+MOTO-109,Classic (<1990),2-Stroke,Adventure,320,29.9,9235,48.1
+MOTO-110,Classic (<1990),2-Stroke,Commuter,105,34.4,19280,49.9
+MOTO-111,Classic (<1990),2-Stroke,Cruiser,260,21.7,6614,33.3
+MOTO-112,Classic (<1990),2-Stroke,Commuter,105,40.7,17429,42.9
+MOTO-113,Classic (<1990),2-Stroke,Commuter,105,33.4,9073,38.7
+MOTO-114,Classic (<1990),2-Stroke,Cruiser,490,15,8435,25.6
+MOTO-115,Classic (<1990),2-Stroke,Scooter,60,31.9,18315,31.9
+MOTO-116,Classic (<1990),2-Stroke,Adventure,240,23.8,8582,41.8
+MOTO-117,Classic (<1990),2-Stroke,Scooter,120,39.6,13639,41.4
+MOTO-118,Classic (<1990),2-Stroke,Sport,295,16,7863,46.7
+MOTO-119,Classic (<1990),2-Stroke,Commuter,120,37.7,17905,36.6
+MOTO-120,Classic (<1990),2-Stroke,Cruiser,270,29.8,1800,33.5
+MOTO-121,Classic (<1990),2-Stroke,Sport,215,31.3,8631,39.6
+MOTO-122,Classic (<1990),2-Stroke,Commuter,125,32.8,8332,37.1
+MOTO-123,Classic (<1990),2-Stroke,Adventure,195,23.8,4071,36.5
+MOTO-124,Classic (<1990),2-Stroke,Cruiser,410,25.4,2453,59.7
+MOTO-125,Classic (<1990),2-Stroke,Commuter,120,38.1,15943,24.9
+MOTO-126,Classic (<1990),2-Stroke,Scooter,60,37.2,14126,43.4
+MOTO-127,Classic (<1990),2-Stroke,Commuter,105,36.3,10520,34.5
+MOTO-128,Classic (<1990),2-Stroke,Commuter,120,22.6,15790,52.8
+MOTO-129,Classic (<1990),2-Stroke,Commuter,140,34.7,18612,33.5
+MOTO-130,Classic (<1990),2-Stroke,Commuter,110,40.7,16351,37.5
+MOTO-131,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,130,60.4,20340,58.1
+MOTO-132,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,115,36.1,25736,60.8
+MOTO-133,Golden 90s (1990-2009),4-Stroke (Carb),Commuter,135,34.8,26524,46.3
+MOTO-134,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,170,46.5,39533,54.9
+MOTO-135,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,135,56.5,31208,57.4
+MOTO-136,Golden 90s (1990-2009),4-Stroke (Carb),Sport,635,38,2920,58.2
+MOTO-137,Golden 90s (1990-2009),4-Stroke (Carb),Sport,570,25.8,12837,63.3
+MOTO-138,Golden 90s (1990-2009),4-Stroke (Carb),Sport,580,38.8,11916,64.3
+MOTO-139,Golden 90s (1990-2009),4-Stroke (Carb),Cruiser,400,37.4,9399,66.6
+MOTO-140,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,140,45.7,28258,60.6
+MOTO-141,Golden 90s (1990-2009),4-Stroke (Carb),Cruiser,945,38.1,10855,65.5
+MOTO-142,Golden 90s (1990-2009),4-Stroke (Carb),Sport,735,26.5,10123,65.3
+MOTO-143,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,115,38.9,19462,54.9
+MOTO-144,Golden 90s (1990-2009),4-Stroke (Carb),Commuter,145,46.8,34253,54
+MOTO-145,Golden 90s (1990-2009),4-Stroke (Carb),Commuter,125,55,20063,49.9
+MOTO-146,Golden 90s (1990-2009),4-Stroke (Carb),Sport,585,33.1,11409,61.9
+MOTO-147,Golden 90s (1990-2009),4-Stroke (Carb),Commuter,110,42.4,27771,39.6
+MOTO-148,Golden 90s (1990-2009),4-Stroke (Carb),Commuter,130,45.9,17294,58.3
+MOTO-149,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,125,34.4,32743,52
+MOTO-150,Golden 90s (1990-2009),4-Stroke (Carb),Sport,745,28.8,12376,60.6
+MOTO-151,Golden 90s (1990-2009),4-Stroke (Carb),Commuter,145,43.6,15360,73.8
+MOTO-152,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,165,52.3,39801,49.5
+MOTO-153,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,155,48.3,34572,41.7
+MOTO-154,Golden 90s (1990-2009),4-Stroke (Carb),Sport,440,36.5,6812,61.1
+MOTO-155,Golden 90s (1990-2009),4-Stroke (Carb),Sport,475,30.8,10946,61.9
+MOTO-156,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,165,49.3,32847,63.7
+MOTO-157,Golden 90s (1990-2009),4-Stroke (Carb),Adventure,700,45.6,7909,56.9
+MOTO-158,Golden 90s (1990-2009),4-Stroke (Carb),Commuter,145,37.5,32213,55.2
+MOTO-159,Golden 90s (1990-2009),4-Stroke (Carb),Cruiser,570,41.7,14080,62.9
+MOTO-160,Golden 90s (1990-2009),4-Stroke (Carb),Commuter,120,37.3,26592,57.1
+MOTO-161,Golden 90s (1990-2009),4-Stroke (Carb),Commuter,145,41.1,32489,45
+MOTO-162,Golden 90s (1990-2009),4-Stroke (Carb),Cruiser,735,30.1,10399,61.6
+MOTO-163,Golden 90s (1990-2009),4-Stroke (Carb),Commuter,145,40.3,26258,61
+MOTO-164,Golden 90s (1990-2009),4-Stroke (Carb),Commuter,130,40.5,29093,46.8
+MOTO-165,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,160,49.2,17074,60.9
+MOTO-166,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,105,44.3,21539,62.9
+MOTO-167,Golden 90s (1990-2009),4-Stroke (Carb),Sport,725,26,8003,62.5
+MOTO-168,Golden 90s (1990-2009),4-Stroke (Carb),Sport,340,31.6,12353,62.8
+MOTO-169,Golden 90s (1990-2009),4-Stroke (Carb),Commuter,120,39.1,26666,56.2
+MOTO-170,Golden 90s (1990-2009),4-Stroke (Carb),Sport,470,28.1,9417,53.1
+MOTO-171,Golden 90s (1990-2009),4-Stroke (Carb),Commuter,140,47.5,26598,59.2
+MOTO-172,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,105,47.3,22713,55.4
+MOTO-173,Golden 90s (1990-2009),4-Stroke (Carb),Commuter,115,46.7,24356,53.3
+MOTO-174,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,170,37.7,44470,53.7
+MOTO-175,Golden 90s (1990-2009),4-Stroke (Carb),Adventure,285,39.1,7268,69.9
+MOTO-176,Golden 90s (1990-2009),4-Stroke (Carb),Commuter,110,51.3,39638,52.7
+MOTO-177,Golden 90s (1990-2009),4-Stroke (Carb),Sport,760,39.2,10720,61.3
+MOTO-178,Golden 90s (1990-2009),4-Stroke (Carb),Sport,335,38.4,9814,67
+MOTO-179,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,105,46.6,36632,64.2
+MOTO-180,Golden 90s (1990-2009),4-Stroke (Carb),Sport,700,38.3,2351,60.4
+MOTO-181,Golden 90s (1990-2009),4-Stroke (Carb),Commuter,135,51.2,30577,45.5
+MOTO-182,Golden 90s (1990-2009),4-Stroke (Carb),Cruiser,610,41.3,9280,57.3
+MOTO-183,Golden 90s (1990-2009),4-Stroke (Carb),Commuter,150,46.9,24739,47.7
+MOTO-184,Golden 90s (1990-2009),4-Stroke (Carb),Cruiser,920,24.2,6315,58.1
+MOTO-185,Golden 90s (1990-2009),4-Stroke (Carb),Sport,785,28.6,9744,56.5
+MOTO-186,Golden 90s (1990-2009),4-Stroke (Carb),Commuter,135,40,25131,44.9
+MOTO-187,Golden 90s (1990-2009),4-Stroke (Carb),Sport,265,26.2,10551,60.8
+MOTO-188,Golden 90s (1990-2009),4-Stroke (Carb),Cruiser,790,29.4,5764,38.8
+MOTO-189,Golden 90s (1990-2009),4-Stroke (Carb),Cruiser,575,32.2,4129,57.1
+MOTO-190,Golden 90s (1990-2009),4-Stroke (Carb),Commuter,110,42.5,21197,56.6
+MOTO-191,Golden 90s (1990-2009),4-Stroke (Carb),Commuter,115,41.2,19833,50.3
+MOTO-192,Golden 90s (1990-2009),4-Stroke (Carb),Adventure,370,24.1,15811,57.2
+MOTO-193,Golden 90s (1990-2009),4-Stroke (Carb),Sport,740,31.7,9787,66.9
+MOTO-194,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,110,41.8,38366,51.2
+MOTO-195,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,135,45.7,25859,58.9
+MOTO-196,Golden 90s (1990-2009),4-Stroke (Carb),Cruiser,485,25.3,8279,60.8
+MOTO-197,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,180,43.4,38613,59.1
+MOTO-198,Golden 90s (1990-2009),4-Stroke (Carb),Commuter,145,39.5,21192,46.9
+MOTO-199,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,125,48.8,29115,55
+MOTO-200,Golden 90s (1990-2009),4-Stroke (Carb),Sport,760,36.3,11080,75.4
+MOTO-201,Golden 90s (1990-2009),4-Stroke (Carb),Adventure,730,40,14826,57.6
+MOTO-202,Golden 90s (1990-2009),4-Stroke (Carb),Commuter,105,38,20346,50.9
+MOTO-203,Golden 90s (1990-2009),4-Stroke (Carb),Sport,810,38.6,14831,64.5
+MOTO-204,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,130,36,38597,61.2
+MOTO-205,Golden 90s (1990-2009),4-Stroke (Carb),Commuter,105,41,29787,52.7
+MOTO-206,Golden 90s (1990-2009),4-Stroke (Carb),Adventure,515,39.7,11136,70.3
+MOTO-207,Golden 90s (1990-2009),4-Stroke (Carb),Commuter,145,36.8,23906,53.1
+MOTO-208,Golden 90s (1990-2009),4-Stroke (Carb),Commuter,105,42.8,24418,65.2
+MOTO-209,Golden 90s (1990-2009),4-Stroke (Carb),Cruiser,805,35.8,3277,57.3
+MOTO-210,Golden 90s (1990-2009),4-Stroke (Carb),Commuter,140,45.4,20209,52.3
+MOTO-211,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,115,50.8,42018,70.1
+MOTO-212,Golden 90s (1990-2009),4-Stroke (Carb),Sport,855,24.4,15527,66.7
+MOTO-213,Golden 90s (1990-2009),4-Stroke (Carb),Cruiser,1070,29.8,7151,55.7
+MOTO-214,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,145,45.7,30463,51.2
+MOTO-215,Golden 90s (1990-2009),4-Stroke (Carb),Adventure,300,36.8,11503,69.8
+MOTO-216,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,105,42.4,37132,56.9
+MOTO-217,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,165,50,20597,83.3
+MOTO-218,Golden 90s (1990-2009),4-Stroke (Carb),Commuter,140,48.5,15218,60.7
+MOTO-219,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,110,54.4,24322,50
+MOTO-220,Golden 90s (1990-2009),4-Stroke (Carb),Sport,790,34,14723,76.6
+MOTO-221,Golden 90s (1990-2009),4-Stroke (Carb),Commuter,130,47.9,36758,44.2
+MOTO-222,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,140,47.3,25903,40.5
+MOTO-223,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,140,46.2,28510,59.3
+MOTO-224,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,125,47.4,32753,67.3
+MOTO-225,Golden 90s (1990-2009),4-Stroke (Carb),Sport,590,38.6,17923,52.4
+MOTO-226,Golden 90s (1990-2009),4-Stroke (Carb),Adventure,560,37.9,16747,53.7
+MOTO-227,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,140,54.2,21946,57.7
+MOTO-228,Golden 90s (1990-2009),4-Stroke (Carb),Adventure,470,29,13851,77.6
+MOTO-229,Golden 90s (1990-2009),4-Stroke (Carb),Cruiser,525,24.9,8611,61.8
+MOTO-230,Golden 90s (1990-2009),4-Stroke (Carb),Commuter,145,32.3,29189,59.5
+MOTO-231,Golden 90s (1990-2009),4-Stroke (Carb),Commuter,145,52.6,36962,55.5
+MOTO-232,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,140,46.5,23415,51.7
+MOTO-233,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,175,49.5,23324,51.2
+MOTO-234,Golden 90s (1990-2009),4-Stroke (Carb),Sport,735,37.8,4660,68.4
+MOTO-235,Golden 90s (1990-2009),4-Stroke (Carb),Commuter,135,45.4,18560,53.8
+MOTO-236,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,110,42.7,31584,66.7
+MOTO-237,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,165,42.3,33705,60.2
+MOTO-238,Golden 90s (1990-2009),4-Stroke (Carb),Cruiser,460,30.8,10533,61.8
+MOTO-239,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,105,51.9,30184,55.2
+MOTO-240,Golden 90s (1990-2009),4-Stroke (Carb),Sport,770,31.8,13791,61.4
+MOTO-241,Golden 90s (1990-2009),4-Stroke (Carb),Adventure,385,45.9,8915,77.1
+MOTO-242,Golden 90s (1990-2009),4-Stroke (Carb),Commuter,125,40.5,35017,65.7
+MOTO-243,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,110,49.6,34195,62.3
+MOTO-244,Golden 90s (1990-2009),4-Stroke (Carb),Commuter,135,38.7,32976,62.5
+MOTO-245,Golden 90s (1990-2009),4-Stroke (Carb),Adventure,560,35.4,7256,58.7
+MOTO-246,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,170,37.6,40859,59.2
+MOTO-247,Golden 90s (1990-2009),4-Stroke (Carb),Commuter,115,46.4,35705,55
+MOTO-248,Golden 90s (1990-2009),4-Stroke (Carb),Commuter,140,37.6,15200,45.2
+MOTO-249,Golden 90s (1990-2009),4-Stroke (Carb),Commuter,135,41.1,27020,50.5
+MOTO-250,Golden 90s (1990-2009),4-Stroke (Carb),Sport,840,31.7,7522,54.4
+MOTO-251,Golden 90s (1990-2009),4-Stroke (Carb),Commuter,135,46,33629,61.4
+MOTO-252,Golden 90s (1990-2009),4-Stroke (Carb),Sport,695,43.8,9995,51.1
+MOTO-253,Golden 90s (1990-2009),4-Stroke (Carb),Commuter,105,36.9,27395,52.3
+MOTO-254,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,115,41.2,22155,58
+MOTO-255,Golden 90s (1990-2009),4-Stroke (Carb),Sport,635,20,17584,68.5
+MOTO-256,Golden 90s (1990-2009),4-Stroke (Carb),Sport,640,18,6966,69.7
+MOTO-257,Golden 90s (1990-2009),4-Stroke (Carb),Adventure,425,26.3,6375,57.1
+MOTO-258,Golden 90s (1990-2009),4-Stroke (Carb),Cruiser,740,18,8978,47.1
+MOTO-259,Golden 90s (1990-2009),4-Stroke (Carb),Cruiser,1020,22,6184,61.1
+MOTO-260,Golden 90s (1990-2009),4-Stroke (Carb),Commuter,135,40.9,15468,54.1
+MOTO-261,Golden 90s (1990-2009),4-Stroke (Carb),Commuter,135,44.2,18258,46.5
+MOTO-262,Golden 90s (1990-2009),4-Stroke (Carb),Sport,545,22,15729,45.9
+MOTO-263,Golden 90s (1990-2009),4-Stroke (Carb),Cruiser,555,33.5,10056,73.5
+MOTO-264,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,155,46.3,33059,58.5
+MOTO-265,Golden 90s (1990-2009),4-Stroke (Carb),Sport,690,28.4,9696,69.9
+MOTO-266,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,165,42.4,27915,60.8
+MOTO-267,Golden 90s (1990-2009),4-Stroke (Carb),Commuter,145,35.2,25428,52.2
+MOTO-268,Golden 90s (1990-2009),4-Stroke (Carb),Cruiser,1050,29.4,10307,66.7
+MOTO-269,Golden 90s (1990-2009),4-Stroke (Carb),Cruiser,495,30.2,10731,70.4
+MOTO-270,Golden 90s (1990-2009),4-Stroke (Carb),Cruiser,915,32.6,7230,51.2
+MOTO-271,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,130,36.9,40176,51
+MOTO-272,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,105,49.6,30450,62.5
+MOTO-273,Golden 90s (1990-2009),4-Stroke (Carb),Sport,385,25.5,8411,77.7
+MOTO-274,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,140,50.4,30415,62.4
+MOTO-275,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,160,41.2,28671,54.2
+MOTO-276,Golden 90s (1990-2009),4-Stroke (Carb),Commuter,135,36.4,35545,46.6
+MOTO-277,Golden 90s (1990-2009),4-Stroke (Carb),Adventure,350,29.4,14447,63.5
+MOTO-278,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,175,50.6,19608,66.1
+MOTO-279,Golden 90s (1990-2009),4-Stroke (Carb),Commuter,105,57.3,13947,56.7
+MOTO-280,Golden 90s (1990-2009),4-Stroke (Carb),Cruiser,765,31.3,8805,56.8
+MOTO-281,Golden 90s (1990-2009),4-Stroke (Carb),Adventure,315,40.1,13272,62.8
+MOTO-282,Golden 90s (1990-2009),4-Stroke (Carb),Commuter,130,42.3,17643,52.8
+MOTO-283,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,105,44.5,35164,71.1
+MOTO-284,Golden 90s (1990-2009),4-Stroke (Carb),Commuter,110,52.9,33006,64.7
+MOTO-285,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,115,36.7,39932,38.1
+MOTO-286,Golden 90s (1990-2009),4-Stroke (Carb),Cruiser,485,25.9,8289,50.2
+MOTO-287,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,170,60.7,35578,54.9
+MOTO-288,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,165,56.7,29959,60.1
+MOTO-289,Golden 90s (1990-2009),4-Stroke (Carb),Commuter,105,52.8,37097,57.7
+MOTO-290,Golden 90s (1990-2009),4-Stroke (Carb),Scooter,120,47.3,23707,50.4
+MOTO-291,Modern FI (2010-2019),4-Stroke (FI),Cruiser,925,40.4,8915,82.5
+MOTO-292,Modern FI (2010-2019),4-Stroke (FI),Sport,900,37.8,8740,80.6
+MOTO-293,Modern FI (2010-2019),4-Stroke (FI),Scooter,310,47,57537,75.4
+MOTO-294,Modern FI (2010-2019),4-Stroke (FI),Sport,930,44.5,16292,78.9
+MOTO-295,Modern FI (2010-2019),4-Stroke (FI),Sport,360,51.5,16942,83
+MOTO-296,Modern FI (2010-2019),4-Stroke (FI),Adventure,565,52.2,14315,77.9
+MOTO-297,Modern FI (2010-2019),4-Stroke (FI),Adventure,800,46.2,14757,81.8
+MOTO-298,Modern FI (2010-2019),4-Stroke (FI),Commuter,150,59.2,28824,69.3
+MOTO-299,Modern FI (2010-2019),4-Stroke (FI),Sport,750,51.4,26335,82.7
+MOTO-300,Modern FI (2010-2019),4-Stroke (FI),Commuter,135,38.7,40351,63.4
+MOTO-301,Modern FI (2010-2019),4-Stroke (FI),Sport,440,36.4,11264,91.4
+MOTO-302,Modern FI (2010-2019),4-Stroke (FI),Sport,845,47.4,13581,76.4
+MOTO-303,Modern FI (2010-2019),4-Stroke (FI),Sport,825,35.9,17292,85.8
+MOTO-304,Modern FI (2010-2019),4-Stroke (FI),Scooter,210,61.5,23422,77.6
+MOTO-305,Modern FI (2010-2019),4-Stroke (FI),Cruiser,1060,44.6,10578,77.1
+MOTO-306,Modern FI (2010-2019),4-Stroke (FI),Adventure,310,38.9,11343,84.5
+MOTO-307,Modern FI (2010-2019),4-Stroke (FI),Commuter,115,50.2,39512,77.5
+MOTO-308,Modern FI (2010-2019),4-Stroke (FI),Commuter,110,50.6,43220,75.9
+MOTO-309,Modern FI (2010-2019),4-Stroke (FI),Scooter,320,55.9,34552,76.3
+MOTO-310,Modern FI (2010-2019),4-Stroke (FI),Scooter,190,59.3,50612,84.3
+MOTO-311,Modern FI (2010-2019),4-Stroke (FI),Commuter,150,52.3,24684,77.3
+MOTO-312,Modern FI (2010-2019),4-Stroke (FI),Commuter,125,50.5,39638,73
+MOTO-313,Modern FI (2010-2019),4-Stroke (FI),Scooter,200,57.2,45797,83.4
+MOTO-314,Modern FI (2010-2019),4-Stroke (FI),Cruiser,515,36.5,9360,76.2
+MOTO-315,Modern FI (2010-2019),4-Stroke (FI),Scooter,305,57.9,42878,80.5
+MOTO-316,Modern FI (2010-2019),4-Stroke (FI),Adventure,815,47.8,13180,78.8
+MOTO-317,Modern FI (2010-2019),4-Stroke (FI),Sport,520,42.3,15709,85.8
+MOTO-318,Modern FI (2010-2019),4-Stroke (FI),Commuter,120,55.2,38207,71.2
+MOTO-319,Modern FI (2010-2019),4-Stroke (FI),Adventure,585,51.4,12972,80.8
+MOTO-320,Modern FI (2010-2019),4-Stroke (FI),Scooter,335,57.3,30938,73.1
+MOTO-321,Modern FI (2010-2019),4-Stroke (FI),Scooter,310,50.2,35742,76.5
+MOTO-322,Modern FI (2010-2019),4-Stroke (FI),Scooter,155,60.3,49175,75.7
+MOTO-323,Modern FI (2010-2019),4-Stroke (FI),Scooter,175,66.6,32142,78.2
+MOTO-324,Modern FI (2010-2019),4-Stroke (FI),Scooter,340,68.6,55161,70.5
+MOTO-325,Modern FI (2010-2019),4-Stroke (FI),Commuter,140,59.4,21530,59.7
+MOTO-326,Modern FI (2010-2019),4-Stroke (FI),Cruiser,920,43.6,12110,85.8
+MOTO-327,Modern FI (2010-2019),4-Stroke (FI),Adventure,435,43.3,14706,80.5
+MOTO-328,Modern FI (2010-2019),4-Stroke (FI),Cruiser,1135,34.9,16386,86.2
+MOTO-329,Modern FI (2010-2019),4-Stroke (FI),Scooter,260,62.8,41714,69.9
+MOTO-330,Modern FI (2010-2019),4-Stroke (FI),Cruiser,890,44.3,11012,77.5
+MOTO-331,Modern FI (2010-2019),4-Stroke (FI),Commuter,115,53,29650,89.1
+MOTO-332,Modern FI (2010-2019),4-Stroke (FI),Sport,385,43.3,11063,81.9
+MOTO-333,Modern FI (2010-2019),4-Stroke (FI),Sport,560,41.8,12367,80.2
+MOTO-334,Modern FI (2010-2019),4-Stroke (FI),Sport,720,39.9,16914,77.9
+MOTO-335,Modern FI (2010-2019),4-Stroke (FI),Sport,480,41.5,16788,88.7
+MOTO-336,Modern FI (2010-2019),4-Stroke (FI),Commuter,125,61.7,31830,74.2
+MOTO-337,Modern FI (2010-2019),4-Stroke (FI),Adventure,435,37.1,10628,79.4
+MOTO-338,Modern FI (2010-2019),4-Stroke (FI),Commuter,130,58.4,30056,78.3
+MOTO-339,Modern FI (2010-2019),4-Stroke (FI),Scooter,175,55.6,48460,71.6
+MOTO-340,Modern FI (2010-2019),4-Stroke (FI),Commuter,140,60.3,34659,67.9
+MOTO-341,Modern FI (2010-2019),4-Stroke (FI),Commuter,115,57.6,34336,77.2
+MOTO-342,Modern FI (2010-2019),4-Stroke (FI),Adventure,665,35.7,12629,76.4
+MOTO-343,Modern FI (2010-2019),4-Stroke (FI),Scooter,260,59.1,31761,78.3
+MOTO-344,Modern FI (2010-2019),4-Stroke (FI),Cruiser,500,48.5,10214,78.2
+MOTO-345,Modern FI (2010-2019),4-Stroke (FI),Sport,495,34.4,19639,91.5
+MOTO-346,Modern FI (2010-2019),4-Stroke (FI),Commuter,130,57.4,21941,79.3
+MOTO-347,Modern FI (2010-2019),4-Stroke (FI),Scooter,315,58,22096,79.8
+MOTO-348,Modern FI (2010-2019),4-Stroke (FI),Commuter,115,55.9,36660,78.4
+MOTO-349,Modern FI (2010-2019),4-Stroke (FI),Commuter,160,45.3,44775,75.8
+MOTO-350,Modern FI (2010-2019),4-Stroke (FI),Sport,740,41.1,12682,77.5
+MOTO-351,Modern FI (2010-2019),4-Stroke (FI),Sport,910,38.3,11775,72.9
+MOTO-352,Modern FI (2010-2019),4-Stroke (FI),Cruiser,1040,46.8,6360,71.4
+MOTO-353,Modern FI (2010-2019),4-Stroke (FI),Commuter,130,52.2,39880,76.9
+MOTO-354,Modern FI (2010-2019),4-Stroke (FI),Commuter,110,64.9,33814,75.6
+MOTO-355,Modern FI (2010-2019),4-Stroke (FI),Scooter,235,56.3,45642,74.8
+MOTO-356,Modern FI (2010-2019),4-Stroke (FI),Scooter,350,53.5,21485,75.9
+MOTO-357,Modern FI (2010-2019),4-Stroke (FI),Scooter,135,48.6,42044,82.8
+MOTO-358,Modern FI (2010-2019),4-Stroke (FI),Sport,585,32.1,19561,71.5
+MOTO-359,Modern FI (2010-2019),4-Stroke (FI),Scooter,275,63,55634,62.3
+MOTO-360,Modern FI (2010-2019),4-Stroke (FI),Commuter,140,56.7,45398,65.1
+MOTO-361,Modern FI (2010-2019),4-Stroke (FI),Scooter,175,51.6,34311,75.9
+MOTO-362,Modern FI (2010-2019),4-Stroke (FI),Adventure,365,42.2,20241,90.3
+MOTO-363,Modern FI (2010-2019),4-Stroke (FI),Scooter,340,43.7,26121,91.6
+MOTO-364,Modern FI (2010-2019),4-Stroke (FI),Commuter,150,56.9,40783,78
+MOTO-365,Modern FI (2010-2019),4-Stroke (FI),Adventure,555,41.9,9423,86.5
+MOTO-366,Modern FI (2010-2019),4-Stroke (FI),Commuter,115,51,32102,65.9
+MOTO-367,Modern FI (2010-2019),4-Stroke (FI),Cruiser,640,34,13341,95.8
+MOTO-368,Modern FI (2010-2019),4-Stroke (FI),Scooter,255,60.2,39212,72.7
+MOTO-369,Modern FI (2010-2019),4-Stroke (FI),Commuter,120,67.9,33914,73.3
+MOTO-370,Modern FI (2010-2019),4-Stroke (FI),Sport,545,35.4,20551,87.1
+MOTO-371,Modern FI (2010-2019),4-Stroke (FI),Scooter,280,56.1,48586,73.4
+MOTO-372,Modern FI (2010-2019),4-Stroke (FI),Sport,305,47.1,14706,79.9
+MOTO-373,Modern FI (2010-2019),4-Stroke (FI),Sport,885,42.1,20078,73.3
+MOTO-374,Modern FI (2010-2019),4-Stroke (FI),Scooter,120,60.8,53036,76.3
+MOTO-375,Modern FI (2010-2019),4-Stroke (FI),Cruiser,715,29.5,13068,86.3
+MOTO-376,Modern FI (2010-2019),4-Stroke (FI),Commuter,125,47.2,20704,60.4
+MOTO-377,Modern FI (2010-2019),4-Stroke (FI),Adventure,315,45.4,12719,86.4
+MOTO-378,Modern FI (2010-2019),4-Stroke (FI),Commuter,140,52.1,45681,71.2
+MOTO-379,Modern FI (2010-2019),4-Stroke (FI),Scooter,120,61.2,35929,84.1
+MOTO-380,Modern FI (2010-2019),4-Stroke (FI),Scooter,185,53.8,34375,74.6
+MOTO-381,Modern FI (2010-2019),4-Stroke (FI),Sport,475,41.6,12489,72.4
+MOTO-382,Modern FI (2010-2019),4-Stroke (FI),Scooter,295,47.2,27840,81.1
+MOTO-383,Modern FI (2010-2019),4-Stroke (FI),Commuter,120,55.8,41010,62
+MOTO-384,Modern FI (2010-2019),4-Stroke (FI),Cruiser,685,44.5,8056,75.7
+MOTO-385,Modern FI (2010-2019),4-Stroke (FI),Commuter,120,59.4,37213,88.3
+MOTO-386,Modern FI (2010-2019),4-Stroke (FI),Sport,325,47.5,17015,75.6
+MOTO-387,Modern FI (2010-2019),4-Stroke (FI),Scooter,300,57.2,29245,72.7
+MOTO-388,Modern FI (2010-2019),4-Stroke (FI),Cruiser,810,29.3,9215,76.5
+MOTO-389,Modern FI (2010-2019),4-Stroke (FI),Commuter,155,55,27598,60.5
+MOTO-390,Modern FI (2010-2019),4-Stroke (FI),Cruiser,1120,36.8,11298,76.4
+MOTO-391,Modern FI (2010-2019),4-Stroke (FI),Adventure,415,52.1,17809,90.9
+MOTO-392,Modern FI (2010-2019),4-Stroke (FI),Scooter,185,52.3,27732,83.4
+MOTO-393,Modern FI (2010-2019),4-Stroke (FI),Scooter,240,62.2,48972,81.5
+MOTO-394,Modern FI (2010-2019),4-Stroke (FI),Scooter,190,50.8,35898,66.3
+MOTO-395,Modern FI (2010-2019),4-Stroke (FI),Commuter,135,54.3,42247,72.9
+MOTO-396,Modern FI (2010-2019),4-Stroke (FI),Scooter,255,41.5,25619,81.3
+MOTO-397,Modern FI (2010-2019),4-Stroke (FI),Adventure,595,35.4,21124,87.6
+MOTO-398,Modern FI (2010-2019),4-Stroke (FI),Scooter,180,64.4,38552,78.2
+MOTO-399,Modern FI (2010-2019),4-Stroke (FI),Scooter,330,42.2,24036,67.2
+MOTO-400,Modern FI (2010-2019),4-Stroke (FI),Scooter,320,59.2,33133,72.3
+MOTO-401,Modern FI (2010-2019),4-Stroke (FI),Scooter,190,67.4,36716,76
+MOTO-402,Modern FI (2010-2019),4-Stroke (FI),Commuter,120,48.6,23078,72.5
+MOTO-403,Modern FI (2010-2019),4-Stroke (FI),Scooter,280,67,44277,83.5
+MOTO-404,Modern FI (2010-2019),4-Stroke (FI),Adventure,965,40.8,23352,89.9
+MOTO-405,Modern FI (2010-2019),4-Stroke (FI),Scooter,155,44.5,57758,73.7
+MOTO-406,Modern FI (2010-2019),4-Stroke (FI),Sport,880,31.5,11200,75
+MOTO-407,Modern FI (2010-2019),4-Stroke (FI),Commuter,145,56.8,38931,76.4
+MOTO-408,Modern FI (2010-2019),4-Stroke (FI),Sport,895,42.3,17568,73.2
+MOTO-409,Modern FI (2010-2019),4-Stroke (FI),Scooter,110,63.9,28308,68.9
+MOTO-410,Modern FI (2010-2019),4-Stroke (FI),Commuter,160,52.7,17180,74.7
+MOTO-411,Modern FI (2010-2019),4-Stroke (FI),Commuter,135,58.1,37350,82.4
+MOTO-412,Modern FI (2010-2019),4-Stroke (FI),Commuter,120,54.9,41496,71.7
+MOTO-413,Modern FI (2010-2019),4-Stroke (FI),Scooter,315,59.1,38759,82.6
+MOTO-414,Modern FI (2010-2019),4-Stroke (FI),Scooter,310,52.2,52978,82.6
+MOTO-415,Modern FI (2010-2019),4-Stroke (FI),Cruiser,765,48.1,12244,77.6
+MOTO-416,Modern FI (2010-2019),4-Stroke (FI),Scooter,295,48.9,53403,66.7
+MOTO-417,Modern FI (2010-2019),4-Stroke (FI),Scooter,150,61,28692,75.4
+MOTO-418,Modern FI (2010-2019),4-Stroke (FI),Sport,790,40.7,25525,76.8
+MOTO-419,Modern FI (2010-2019),4-Stroke (FI),Sport,735,30.2,11323,85.5
+MOTO-420,Modern FI (2010-2019),4-Stroke (FI),Scooter,160,48.1,30004,68.5
+MOTO-421,Modern FI (2010-2019),4-Stroke (FI),Cruiser,570,41.9,6760,78.2
+MOTO-422,Modern FI (2010-2019),4-Stroke (FI),Adventure,535,39.3,17718,87.1
+MOTO-423,Modern FI (2010-2019),4-Stroke (FI),Scooter,310,55.9,52579,61.5
+MOTO-424,Modern FI (2010-2019),4-Stroke (FI),Scooter,305,52.7,32192,75.1
+MOTO-425,Modern FI (2010-2019),4-Stroke (FI),Commuter,115,49.6,25854,85.1
+MOTO-426,Modern FI (2010-2019),4-Stroke (FI),Commuter,145,49.5,24703,77.8
+MOTO-427,Modern FI (2010-2019),4-Stroke (FI),Commuter,130,55.6,30476,76
+MOTO-428,Modern FI (2010-2019),4-Stroke (FI),Commuter,145,51.6,48289,71.1
+MOTO-429,Modern FI (2010-2019),4-Stroke (FI),Scooter,340,49.8,47471,75.6
+MOTO-430,Modern FI (2010-2019),4-Stroke (FI),Cruiser,1185,46,5807,86.4
+MOTO-431,Modern FI (2010-2019),4-Stroke (FI),Commuter,155,60,27948,82.5
+MOTO-432,Modern FI (2010-2019),4-Stroke (FI),Scooter,185,58.4,48778,66.1
+MOTO-433,Modern FI (2010-2019),4-Stroke (FI),Scooter,205,59.9,55812,73
+MOTO-434,Modern FI (2010-2019),4-Stroke (FI),Scooter,325,64.7,46113,79.3
+MOTO-435,Modern FI (2010-2019),4-Stroke (FI),Commuter,125,56.7,39849,67.2
+MOTO-436,Modern FI (2010-2019),4-Stroke (FI),Scooter,225,61.4,42191,72.1
+MOTO-437,Modern FI (2010-2019),4-Stroke (FI),Commuter,125,52,30249,79.6
+MOTO-438,Modern FI (2010-2019),4-Stroke (FI),Commuter,120,45.8,38705,70.5
+MOTO-439,Modern FI (2010-2019),4-Stroke (FI),Scooter,135,48.9,20170,78.1
+MOTO-440,Modern FI (2010-2019),4-Stroke (FI),Adventure,450,46.1,13602,69.5
+MOTO-441,Modern FI (2010-2019),4-Stroke (FI),Sport,585,39.1,24036,84
+MOTO-442,Modern FI (2010-2019),4-Stroke (FI),Adventure,1185,47.9,14088,91
+MOTO-443,Modern FI (2010-2019),4-Stroke (FI),Scooter,350,52.2,44318,81.4
+MOTO-444,Modern FI (2010-2019),4-Stroke (FI),Commuter,115,62.1,32458,66.9
+MOTO-445,Modern FI (2010-2019),4-Stroke (FI),Sport,990,41.3,13374,83.2
+MOTO-446,Modern FI (2010-2019),4-Stroke (FI),Adventure,410,49.1,8566,74.3
+MOTO-447,Modern FI (2010-2019),4-Stroke (FI),Scooter,220,58.3,52861,64.2
+MOTO-448,Modern FI (2010-2019),4-Stroke (FI),Scooter,340,60.3,26042,85.7
+MOTO-449,Modern FI (2010-2019),4-Stroke (FI),Scooter,310,62.8,47640,75.3
+MOTO-450,Modern FI (2010-2019),4-Stroke (FI),Scooter,235,52.1,48588,69.1
+MOTO-451,Modern FI (2010-2019),4-Stroke (FI),Cruiser,990,42.2,13655,90.9
+MOTO-452,Modern FI (2010-2019),4-Stroke (FI),Commuter,130,53.3,32397,73.9
+MOTO-453,Modern FI (2010-2019),4-Stroke (FI),Sport,355,42.7,18665,81.8
+MOTO-454,Modern FI (2010-2019),4-Stroke (FI),Adventure,715,37,11795,78.4
+MOTO-455,Modern FI (2010-2019),4-Stroke (FI),Scooter,150,58.4,28005,75.5
+MOTO-456,Modern FI (2010-2019),4-Stroke (FI),Commuter,120,55.2,32478,78
+MOTO-457,Modern FI (2010-2019),4-Stroke (FI),Commuter,140,51.3,23010,75.7
+MOTO-458,Modern FI (2010-2019),4-Stroke (FI),Scooter,265,51.9,36724,64.3
+MOTO-459,Modern FI (2010-2019),4-Stroke (FI),Commuter,150,54.5,25690,60.7
+MOTO-460,Modern FI (2010-2019),4-Stroke (FI),Sport,985,48.2,20119,84.1
+MOTO-461,EV Era (2020+),Electric (EV),Scooter,0,90.4,43400,89
+MOTO-462,EV Era (2020+),Electric (EV),Commuter,0,66.9,38330,83.3
+MOTO-463,EV Era (2020+),Electric (EV),Adventure,0,67.4,6450,92.1
+MOTO-464,EV Era (2020+),Electric (EV),Commuter,0,73.2,37759,86.1
+MOTO-465,EV Era (2020+),Electric (EV),Commuter,0,101.5,29005,86.5
+MOTO-466,EV Era (2020+),Electric (EV),Scooter,0,99.5,36400,94.4
+MOTO-467,EV Era (2020+),Electric (EV),Commuter,0,94,20747,79.6
+MOTO-468,EV Era (2020+),Electric (EV),Scooter,0,72.6,41387,91.3
+MOTO-469,EV Era (2020+),Electric (EV),Commuter,0,79.8,17118,90.7
+MOTO-470,EV Era (2020+),Electric (EV),Scooter,0,101.4,24044,97.3
+MOTO-471,EV Era (2020+),Electric (EV),Scooter,0,96.7,34405,84.2
+MOTO-472,EV Era (2020+),Electric (EV),Scooter,0,83.3,44558,92.8
+MOTO-473,EV Era (2020+),Electric (EV),Sport,0,85.3,13237,94.4
+MOTO-474,EV Era (2020+),Electric (EV),Scooter,0,98,36862,83.2
+MOTO-475,EV Era (2020+),Electric (EV),Adventure,0,73.6,11012,98.9
+MOTO-476,EV Era (2020+),Electric (EV),Scooter,0,105,34792,90.2
+MOTO-477,EV Era (2020+),Electric (EV),Commuter,0,89.8,33673,83.2
+MOTO-478,EV Era (2020+),Electric (EV),Adventure,0,90.1,6167,89.7
+MOTO-479,EV Era (2020+),Electric (EV),Commuter,0,86.4,23413,82.1
+MOTO-480,EV Era (2020+),Electric (EV),Commuter,0,93.9,47611,85.6
+MOTO-481,EV Era (2020+),Electric (EV),Commuter,0,85.8,21876,74
+MOTO-482,EV Era (2020+),Electric (EV),Sport,0,90.2,10507,95
+MOTO-483,EV Era (2020+),Electric (EV),Scooter,0,88.3,41578,85.4
+MOTO-484,EV Era (2020+),Electric (EV),Scooter,0,89.6,26132,80.3
+MOTO-485,EV Era (2020+),Electric (EV),Scooter,0,104.2,17948,83.1
+MOTO-486,EV Era (2020+),Electric (EV),Sport,0,76.6,15082,85.2
+MOTO-487,EV Era (2020+),Electric (EV),Commuter,0,75.4,27444,80.3
+MOTO-488,EV Era (2020+),Electric (EV),Adventure,0,80.8,12919,99
+MOTO-489,EV Era (2020+),Electric (EV),Commuter,0,87.7,35944,83.4
+MOTO-490,EV Era (2020+),Electric (EV),Scooter,0,98.8,24811,94.7
+MOTO-491,EV Era (2020+),Electric (EV),Cruiser,0,68.3,9363,86.7
+MOTO-492,EV Era (2020+),Electric (EV),Commuter,0,88.2,40170,92.7
+MOTO-493,EV Era (2020+),Electric (EV),Sport,0,67.5,17140,99
+MOTO-494,EV Era (2020+),Electric (EV),Cruiser,0,82.9,6862,83.9
+MOTO-495,EV Era (2020+),Electric (EV),Commuter,0,88.1,30921,79.8
+MOTO-496,EV Era (2020+),Electric (EV),Commuter,0,71.6,22764,80.7
+MOTO-497,EV Era (2020+),Electric (EV),Commuter,0,94.7,20537,84.6
+MOTO-498,EV Era (2020+),Electric (EV),Scooter,0,89.7,36650,87.9
+MOTO-499,EV Era (2020+),Electric (EV),Scooter,0,86.5,46692,76.6
+MOTO-500,EV Era (2020+),Electric (EV),Scooter,0,95.3,35831,93.1
+MOTO-501,EV Era (2020+),Electric (EV),Commuter,0,86,36001,86.4
+MOTO-502,EV Era (2020+),Electric (EV),Commuter,0,108.8,25784,84.5
+MOTO-503,EV Era (2020+),Electric (EV),Scooter,0,103.6,42048,88
+MOTO-504,EV Era (2020+),Electric (EV),Scooter,0,85.9,21424,87.7
+MOTO-505,EV Era (2020+),Electric (EV),Commuter,0,92.4,27533,89.2
+MOTO-506,EV Era (2020+),Electric (EV),Scooter,0,104,27205,89
+MOTO-507,EV Era (2020+),Electric (EV),Scooter,0,108.2,39309,90.3
+MOTO-508,EV Era (2020+),Electric (EV),Commuter,0,108.5,27904,86.9
+MOTO-509,EV Era (2020+),Electric (EV),Commuter,0,94.5,37591,89
+MOTO-510,EV Era (2020+),Electric (EV),Commuter,0,94.6,28259,81.8
+MOTO-511,EV Era (2020+),Electric (EV),Adventure,0,78.3,8514,95.4
+MOTO-512,EV Era (2020+),Electric (EV),Scooter,0,104.3,40826,92.9
+MOTO-513,EV Era (2020+),Electric (EV),Scooter,0,114.4,47008,71.4
+MOTO-514,EV Era (2020+),Electric (EV),Scooter,0,102.4,33870,91.3
+MOTO-515,EV Era (2020+),Electric (EV),Adventure,0,64.3,13465,88.8
+MOTO-516,EV Era (2020+),Electric (EV),Sport,0,100.4,5722,96
+MOTO-517,EV Era (2020+),Electric (EV),Commuter,0,99.2,42480,78.3
+MOTO-518,EV Era (2020+),Electric (EV),Commuter,0,101.6,18585,85
+MOTO-519,EV Era (2020+),Electric (EV),Scooter,0,104.3,18272,88.8
+MOTO-520,EV Era (2020+),Electric (EV),Scooter,0,89.1,22647,84.1
+MOTO-521,EV Era (2020+),Electric (EV),Commuter,0,90.8,40624,82.2
+MOTO-522,EV Era (2020+),Electric (EV),Commuter,0,104.4,33724,90.3
+MOTO-523,EV Era (2020+),Electric (EV),Commuter,0,84.7,12893,82.1
+MOTO-524,EV Era (2020+),Electric (EV),Sport,0,68.9,9796,95
+MOTO-525,EV Era (2020+),Electric (EV),Cruiser,0,63.2,5741,85.2
+MOTO-526,EV Era (2020+),Electric (EV),Commuter,0,94.6,28596,93.6
+MOTO-527,EV Era (2020+),Electric (EV),Cruiser,0,89.4,8041,95
+MOTO-528,EV Era (2020+),Electric (EV),Sport,0,68.4,11748,85
+MOTO-529,EV Era (2020+),Electric (EV),Commuter,0,77,27745,83.5
+MOTO-530,EV Era (2020+),Electric (EV),Sport,0,77.7,18917,83
+MOTO-531,EV Era (2020+),Electric (EV),Scooter,0,108.7,26698,96.5
+MOTO-532,EV Era (2020+),Electric (EV),Cruiser,0,71.6,6888,92.1
+MOTO-533,EV Era (2020+),Electric (EV),Sport,0,93.2,6971,91.3
+MOTO-534,EV Era (2020+),Electric (EV),Cruiser,0,68.2,7096,90.7
+MOTO-535,EV Era (2020+),Electric (EV),Scooter,0,81.7,31260,92.5
+MOTO-536,EV Era (2020+),Electric (EV),Scooter,0,108.3,44738,86.3
+MOTO-537,EV Era (2020+),Electric (EV),Adventure,0,73.5,14458,91.5
+MOTO-538,EV Era (2020+),Electric (EV),Commuter,0,105.3,31519,86.2
+MOTO-539,EV Era (2020+),Electric (EV),Scooter,0,107.3,46595,84.7
+MOTO-540,EV Era (2020+),Electric (EV),Cruiser,0,80.1,5598,86.3
+MOTO-541,EV Era (2020+),Electric (EV),Cruiser,0,87.5,11878,85.9
+MOTO-542,EV Era (2020+),Electric (EV),Scooter,0,112,40636,86.3
+MOTO-543,EV Era (2020+),Electric (EV),Scooter,0,81.5,17635,90.4
+MOTO-544,EV Era (2020+),Electric (EV),Commuter,0,75.7,31855,91.8
+MOTO-545,EV Era (2020+),Electric (EV),Commuter,0,99,20699,86.2
+MOTO-546,EV Era (2020+),Electric (EV),Scooter,0,103.9,38170,94.7
+MOTO-547,EV Era (2020+),Electric (EV),Scooter,0,119.9,37565,92.4
+MOTO-548,EV Era (2020+),Electric (EV),Sport,0,83.2,8521,90.4
+MOTO-549,EV Era (2020+),Electric (EV),Commuter,0,97.2,22246,78.4
+MOTO-550,EV Era (2020+),Electric (EV),Commuter,0,106.3,17439,85.2
+MOTO-551,EV Era (2020+),Electric (EV),Scooter,0,97.1,29327,87.6
+MOTO-552,EV Era (2020+),Electric (EV),Scooter,0,100.9,38645,99
+MOTO-553,EV Era (2020+),Electric (EV),Scooter,0,92.4,30105,89.6
+MOTO-554,EV Era (2020+),Electric (EV),Commuter,0,100.4,27467,79.9
+MOTO-555,EV Era (2020+),Electric (EV),Scooter,0,114.4,21492,98.8
+MOTO-556,EV Era (2020+),Electric (EV),Commuter,0,90.2,27722,80
+MOTO-557,EV Era (2020+),Electric (EV),Scooter,0,99.1,31996,94.9
+MOTO-558,EV Era (2020+),Electric (EV),Sport,0,53.5,16913,98.4
+MOTO-559,EV Era (2020+),Electric (EV),Commuter,0,96.9,36343,93.5
+MOTO-560,EV Era (2020+),Electric (EV),Scooter,0,109.3,21996,91
+MOTO-561,EV Era (2020+),Electric (EV),Sport,0,73.1,20627,92.5
+MOTO-562,EV Era (2020+),Electric (EV),Commuter,0,89,31401,82
+MOTO-563,EV Era (2020+),Electric (EV),Scooter,0,94.3,17601,87.8
+MOTO-564,EV Era (2020+),Electric (EV),Scooter,0,95.9,23148,89.3
+MOTO-565,EV Era (2020+),Electric (EV),Scooter,0,67.5,19920,93.8
+MOTO-566,EV Era (2020+),Electric (EV),Commuter,0,92.4,19497,98.5
+MOTO-567,EV Era (2020+),Electric (EV),Scooter,0,100.3,27215,83.2
+MOTO-568,EV Era (2020+),Electric (EV),Commuter,0,94.6,29471,86
+MOTO-569,EV Era (2020+),Electric (EV),Sport,0,75.4,8069,95
+MOTO-570,EV Era (2020+),Electric (EV),Scooter,0,89.6,47197,91.9
+MOTO-571,EV Era (2020+),Electric (EV),Scooter,0,91.1,36486,92.7
+MOTO-572,EV Era (2020+),Electric (EV),Commuter,0,75.3,28458,77.9
+MOTO-573,EV Era (2020+),Electric (EV),Scooter,0,74.4,23950,84.6
+MOTO-574,EV Era (2020+),Electric (EV),Scooter,0,88.5,35540,77.6
+MOTO-575,EV Era (2020+),Electric (EV),Scooter,0,97,42997,90.3
+MOTO-576,EV Era (2020+),Electric (EV),Scooter,0,106.6,24289,87.4
+MOTO-577,EV Era (2020+),Electric (EV),Scooter,0,95.5,27273,89.8
+MOTO-578,EV Era (2020+),Electric (EV),Scooter,0,85.6,36973,81.5
+MOTO-579,EV Era (2020+),Electric (EV),Scooter,0,82.6,28072,89.5
+MOTO-580,EV Era (2020+),Electric (EV),Commuter,0,119.1,16318,86.6
+MOTO-581,EV Era (2020+),Electric (EV),Scooter,0,105.5,33727,90.1
+MOTO-582,EV Era (2020+),Electric (EV),Commuter,0,94.8,32215,93.2
+MOTO-583,EV Era (2020+),Electric (EV),Scooter,0,97.8,30109,89.8
+MOTO-584,EV Era (2020+),Electric (EV),Commuter,0,92.3,33273,85.2
+MOTO-585,EV Era (2020+),Electric (EV),Scooter,0,88.9,42387,81.1
+MOTO-586,EV Era (2020+),Electric (EV),Scooter,0,91.2,33935,76.9
+MOTO-587,EV Era (2020+),Electric (EV),Scooter,0,119.7,23800,86.9
+MOTO-588,EV Era (2020+),Electric (EV),Scooter,0,90.6,37230,91.4
+MOTO-589,EV Era (2020+),Electric (EV),Scooter,0,105.4,33632,88.8
+MOTO-590,EV Era (2020+),Electric (EV),Scooter,0,84.2,46791,94.6
+MOTO-591,EV Era (2020+),Electric (EV),Scooter,0,83,23820,95.4
+MOTO-592,EV Era (2020+),Electric (EV),Commuter,0,87.3,38230,88.1
+MOTO-593,EV Era (2020+),Electric (EV),Sport,0,76.4,19387,92.4
+MOTO-594,EV Era (2020+),Electric (EV),Scooter,0,94.4,46962,83.3
+MOTO-595,EV Era (2020+),Electric (EV),Commuter,0,90.8,37162,86.3
+MOTO-596,EV Era (2020+),Electric (EV),Commuter,0,105.3,33882,81
+MOTO-597,EV Era (2020+),Electric (EV),Commuter,0,83.8,15686,80.4
+MOTO-598,EV Era (2020+),Electric (EV),Commuter,0,102.1,30401,83.5
+MOTO-599,EV Era (2020+),Electric (EV),Commuter,0,74.7,20026,86.8
+MOTO-600,EV Era (2020+),Electric (EV),Sport,0,77.6,11697,90.7
